@@ -10,7 +10,7 @@ The repository contains only public plugin manifests, instructions, README files
 
 Claude: add this repository as a marketplace from Customize > Plugins > Add > Add marketplace, then install ChatToPod and connect its bundled connector.
 
-ChatGPT: [download the package](https://chattopod.com/downloads/chattopod-chatgpt-plugin.zip) and import it from the plugin page. MCP chat activation currently uses Developer mode until a public listing is approved.
+ChatGPT: On an eligible account, follow the [ChatToPod setup guide](https://chattopod.com/start#chatgpt) to add ChatToPod as a custom MCP server and connect your account.
 
 Public store listing is not yet approved. Private installation and marketplace distribution do not imply store approval.
 

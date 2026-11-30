@@ -8,9 +8,7 @@
 
 ## ChatGPTに追加
 
-ChatGPTのプラグイン画面で「Add plugin」→「Upload plugin」を選び、`chattopod-chatgpt-plugin.zip`をアップロードします。接続先と使い方はパッケージに含まれるため、利用者がMCP URLやAPIキーを入力する必要はありません。追加画面は実アカウントで確認済みですが、この版のアップロード完了と接続はまだ確認していません。
-
-`chattopod-chatgpt-plugin.zip`は公式のAgent Plugins形式の申請・配布用パッケージです。公開審査を通過した後は、公式一覧からも追加できます。公開申請・掲載はまだ完了していません。開発用のローカル配布元には`chattopod-plugin-marketplace.zip`を使います。
+対応するアカウントで、[ChatToPod の設定ガイド](https://chattopod.com/start#chatgpt)に沿ってカスタム MCP サーバーとして追加し、接続してください。
 
 ## About
 
